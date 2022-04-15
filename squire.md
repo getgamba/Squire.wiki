@@ -18,10 +18,13 @@ Nodebrewやnvm等のバージョン管理管理ツールを使用し、8.15.0に
 consolo.logを使用する場合はシングルクォートを使ってビルドをすること
 
 # ローカル環境で確認する方法
+
 ビルドが完了したら、`rnclient/node_modules/squire-rte/build/`に「make all」で作成したbuildディレクトリをコピーする
 
 コピー例
+
 ` cp -r build/ ../gamba/rnclient/node_modules/squire-rte/build`
 
 なお、native側で反映確認する際はpackage.json-native内のprepareに記述されているコマンドを実行してから確認すること
+
 `bin/gen-text-file-json src/native/assets/resources.json src/native/assets/rich-text-editor.txt node_modules/dompurify/dist/purify.min.js node_modules/squire-rte/build/squire.js node_modules/highcharts/highcharts.js;`
