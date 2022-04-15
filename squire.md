@@ -4,7 +4,9 @@
 `less Makefile`
 
 source内で任意のファイルを修正したら下記コマンドでbuildディレクトリ内のsquire.jsが反映される
+
 `rm -rf build/`
+
 `make all`
 
 この時make allを実行する際はnode verが**「8.15.0」**でないとエラーとなってビルドが失敗されます。
